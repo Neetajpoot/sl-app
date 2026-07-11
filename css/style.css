@@ -4,47 +4,74 @@
     box-sizing: border-box;
 }
 
-.main-section {
+.hero-section {
     display: flex;
     justify-content: center;
-    align-items: start;
+    align-items: center;
     height: 100vh;
-    width: 100vw;
-    background-color: rgb(73, 50, 1);
-    gap: 80px;
+    width: 100%;
+    background: linear-gradient(135deg, #ff6b00, #3056d3);
+
 }
 
-.header {
+.main-heading {
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 80px;
-    width: 100%;
-    background-color: blue;
-    justify-content: space-between;
-
+    flex-direction: column;
+    gap: 25px;
+    height: 200px;
+    max-width: 800px;
+    width: 90%;
+    text-align: center;
 }
 
-.home{
-     display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 80px;
-    width: 30%;
-    gap: 50px;
+.heading {
+    color: white;
+    font: 900;
+    font-size: 50px;
 }
 
-.home li{
-list-style: none;
-color: white;
-
+.sab-eading {
+    color: white;
 }
 
-.logo{
-     display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 80px;
-    width: 30%;
-    background-color: antiquewhite;
+.project-button {
+    
+   padding: 12px 14px 12px 14px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+}
+
+@media (max-width:768px) {
+    .heading {
+        font-size: 38px;
+    }
+
+    .sab-eading {
+        font-size: 18px;
+    }
+
+    .project-button {
+        width: 110px;
+        height: 38px;
+    }
+}
+
+@media (max-width:480px) {
+    .heading {
+        font-size: 30px;
+    }
+
+    .sab-eading {
+        font-size: 16px;
+        padding: 0 15px;
+    }
+
+    .project-button {
+        width: 100px;
+        height: 36px;
+        font-size: 14px;
+    }
 }

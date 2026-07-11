@@ -1,0 +1,133 @@
+from textwrap import dedent
+
+html = dedent("""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Git Team Demo</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f5f7fb;color:#222;line-height:1.6}
+html{scroll-behavior:smooth}
+nav{position:sticky;top:0;background:#111;color:#fff;padding:15px 40px;display:flex;justify-content:space-between}
+nav a{color:#fff;text-decoration:none;margin-left:20px}
+section{padding:70px 8%}
+.hero{height:90vh;display:flex;flex-direction:column;justify-content:center;align-items:center;background:linear-gradient(135deg,#ff6b00,#3056d3);color:#fff;text-align:center}
+.hero h1{font-size:52px}
+.btn{margin-top:20px;padding:12px 25px;border:none;border-radius:8px;background:#fff;font-weight:bold}
+.badge{display:inline-block;background:#111;color:#fff;padding:8px 18px;border-radius:20px;margin-bottom:20px}
+.cards,.team,.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card,.member,.stat{background:#fff;padding:20px;border-radius:12px;box-shadow:0 5px 15px rgba(0,0,0,.1)}
+.stat{text-align:center;background:#3056d3;color:#fff}
+.avatar{width:80px;height:80px;border-radius:50%;background:#ff6b00;color:#fff;display:flex;justify-content:center;align-items:center;font-size:28px;margin:0 auto 10px}
+.member{text-align:center}
+form{max-width:600px;margin:auto;display:grid;gap:15px}
+input,textarea{padding:12px;border:1px solid #ccc;border-radius:8px}
+footer{background:#111;color:#fff;text-align:center;padding:25px}
+.toggle{position:fixed;right:20px;bottom:20px;padding:12px;border:none;border-radius:50%}
+.dark{background:#111;color:#eee}
+.dark .card,.dark .member{background:#222;color:#fff}
+.dark input,.dark textarea{background:#333;color:#fff;border-color:#666}
+</style>
+</head>
+<body>
+
+<nav>
+<div>
+<b>Skill Plus</b><br>
+<small>👨‍💻 Navbar Developed By Rahul</small>
+</div>
+<div>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#stats">Stats</a>
+<a href="#team">Team</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<section class="hero">
+<div class="badge">👨‍💻 Developed By: Neeta | Branch: feature/hero | Commit: Hero Completed</div>
+<h1>Git & GitHub Collaboration Project</h1>
+<p>Every developer works on a separate branch and finally Rahul merges all branches.</p>
+<button class="btn">Start Project</button>
+</section>
+
+<section id="about">
+<div class="badge">👨‍💻 Developed By: Rahul | Branch: feature/about</div>
+<h2>About Project</h2>
+<div class="card">
+<p>This project is created to practice Git branches, commits, merge, pull requests and collaboration exactly like a software company.</p>
+</div>
+</section>
+
+<section id="services">
+<div class="badge">👨‍💻 Developed By: Kanchan | Branch: feature/services</div>
+<h2>Assigned Work</h2>
+<div class="cards">
+<div class="card"><h3>Rahul</h3><p>Navbar, About, Final Merge</p></div>
+<div class="card"><h3>Neeta</h3><p>Hero Section</p></div>
+<div class="card"><h3>Kanchan</h3><p>Services Section</p></div>
+<div class="card"><h3>Chetan</h3><p>Contact Form</p></div>
+<div class="card"><h3>Mithun</h3><p>Team Section + Dark Mode</p></div>
+<div class="card"><h3>Devesh</h3><p>Counter Animation</p></div>
+</div>
+</section>
+
+<section id="stats">
+<div class="badge">👨‍💻 Developed By: Devesh | Branch: feature/counter</div>
+<h2>Project Statistics</h2>
+<div class="stats">
+<div class="stat"><h1 class="num" data-target="6">0</h1><p>Developers</p></div>
+<div class="stat"><h1 class="num" data-target="6">0</h1><p>Branches</p></div>
+<div class="stat"><h1 class="num" data-target="24">0</h1><p>Commits</p></div>
+<div class="stat"><h1 class="num" data-target="1">0</h1><p>Main Branch</p></div>
+</div>
+</section>
+
+<section id="team">
+<div class="badge">👨‍💻 Developed By: Mithun | Branch: feature/team</div>
+<h2>Team Members</h2>
+<div class="team">
+<div class="member"><div class="avatar">R</div><h3>Rahul</h3><p>Leader</p></div>
+<div class="member"><div class="avatar">N</div><h3>Neeta</h3><p>Hero</p></div>
+<div class="member"><div class="avatar">K</div><h3>Kanchan</h3><p>Services</p></div>
+<div class="member"><div class="avatar">C</div><h3>Chetan</h3><p>Contact</p></div>
+<div class="member"><div class="avatar">M</div><h3>Mithun</h3><p>JS</p></div>
+<div class="member"><div class="avatar">D</div><h3>Devesh</h3><p>Counter</p></div>
+</div>
+</section>
+
+<section id="contact">
+<div class="badge">👨‍💻 Developed By: Chetan | Branch: feature/contact</div>
+<h2>Contact</h2>
+<form onsubmit="event.preventDefault();alert('Submitted!')">
+<input placeholder="Name">
+<input type="email" placeholder="Email">
+<textarea rows="5" placeholder="Message"></textarea>
+<button class="btn">Send</button>
+</form>
+</section>
+
+<footer>
+<p><strong>👨‍💻 Final Integration & Merge By Rahul</strong></p>
+<p>© 2026 Skill Plus Git Practice Project</p>
+</footer>
+
+<button class="toggle" onclick="document.body.classList.toggle('dark')">🌙</button>
+
+<script>
+document.querySelectorAll(".num").forEach(n=>{
+let t=+n.dataset.target,c=0;
+let i=setInterval(()=>{c++;n.textContent=c;if(c>=t)clearInterval(i)},40);
+});
+</script>
+
+</body>
+</html>""")
+
+path="/mnt/data/index.html"
+with open(path,"w",encoding="utf-8") as f:
+    f.write(html)
+print(path)
